@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #000;
+}
+
+p {
+    font-size: 12;
+    line-height: 8px;
+    text-align: center;
+    -webkit-background-size: cover;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background: url(jen.jpg)no-repeat center/cover;
+    background-attachment: fixed;
+    -webkit-background-clip: text;
+    -webkit-test-fill-center: rgb(255, 255, 255, 0)
+}
+
+/* Phones */
+@media (max-width: 600px) {  
+  .header, .content, .footer {
+    width: 100%;
+    padding: 1rem;
+  }
+}
+
+/* Tablets */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .header, .content, .footer {
+    width: 90%;
+    margin: auto;
+  }
+}
